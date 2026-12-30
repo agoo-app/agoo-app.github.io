@@ -61,15 +61,13 @@ header {
     text-decoration: none;
 }
 
-h1,
-.title {
+h1 {
     margin: 2rem 0 0.5rem;
     font-size: 1.75rem;
     line-height: 1.25;
 }
 
-h2,
-h3 {
+h2 {
     margin: 1.75rem 0 0.25rem;
     font-size: 1.125rem;
     line-height: 1.4;
@@ -92,9 +90,4 @@ ol {
 
 .updated {
     color: var(--muted);
-}
-
-#uk {
-    margin-top: 3rem;
-    border-top: 1px solid var(--line);
 }
